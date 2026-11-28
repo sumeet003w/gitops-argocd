@@ -1,0 +1,7 @@
+Udemy Link for Video:
+https://samsungu.udemy.com/course/argo-cd-rollouts-gitops/learn/lecture/53754963#overview
+
+Github Repo
+https://github.com/lm-academy/argocd-example-apps-labs
+https://github.com/lm-academy/argocd-example-apps
+https://github.com/lm-academy/argocd-course
