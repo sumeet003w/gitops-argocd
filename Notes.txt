@@ -1,0 +1,7 @@
+ArgoCD Components:
+1. argocd-repo-server
+2. argocd server
+3. argocd application controller
+4. argocd applicationset controller
+5. argocd notification controller
+6. argocd dex server
