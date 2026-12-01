@@ -1,3 +1,4 @@
+ArgoCD Architecure>>>
 ArgoCD Components:
 1. argocd-repo-server
 2. argocd server
@@ -5,3 +6,7 @@ ArgoCD Components:
 4. argocd applicationset controller
 5. argocd notification controller
 6. argocd dex server
+
+Application CRD
+
+Sync and Health Statuses
